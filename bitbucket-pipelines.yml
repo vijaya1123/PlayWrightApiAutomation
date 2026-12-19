@@ -1,0 +1,11 @@
+pipelines:
+default:
+- step:
+name: Run Playwright Tests
+image: mcr.microsoft.com/playwright:v1.29.2-focal
+script:
+- npm ci
+- npx playwright install --with-deps
+- npm run test:api
+artifacts:
+- playwright-report/index.html

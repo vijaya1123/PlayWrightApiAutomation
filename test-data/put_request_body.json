@@ -1,0 +1,12 @@
+{
+    "firstname": "Jack",
+    "lastname":"williams",
+    "totalprice":1000,
+    "depositpaid":true,
+    "bookingdates":{
+        "checkin":"2020-03-03",
+        "checkout":"2021-03-03"
+},
+"additionalneeds":"orange"
+
+}
